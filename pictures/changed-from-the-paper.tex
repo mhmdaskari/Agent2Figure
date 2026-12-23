@@ -1,0 +1,23 @@
+\documentclass{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\usepackage{a2f-tikz}
+\graphicspath{{fig/}}
+\begin{document}
+\section{Overview}
+\section{Encoder}\label{sec:encoder}
+The figure is set in the font of this text, and the section number in its first panel is a live reference. The teal
+arrows and blocks and the solid panels are chosen here, in the paper; \texttt{figure.tikz} is as Agent2Figure wrote it.
+\begin{figure}[h]
+  \centering
+  \atfset{font=document}                                    % the paper's own font
+  \atfrelabel{panel_enc/2}{Encoder (\S\ref{sec:encoder})}   % live references in labels
+  \atfrecolor{a2fEdgeDefault}{teal}                         % colors: here, the plain arrows
+  \atfrestyle{every trapezoid}{shade=none, fill=teal!15}    % fills and lines; the legend follows
+  \atfrestyle{every panel}{solid}
+  \input{fig/figure.tikz}
+  \caption{The video world model.}
+\end{figure}
+\end{document}

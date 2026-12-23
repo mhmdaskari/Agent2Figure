@@ -1,0 +1,6121 @@
+[
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-external-lualatex",
+  "className": "acmart",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7615,
+   "glyphs": 7439,
+   "code": 3156,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-external-pdflatex",
+  "className": "acmart",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7123,
+   "glyphs": 7279,
+   "code": 3472,
+   "photo": 735,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-external-xelatex",
+  "className": "acmart",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7700,
+   "glyphs": 12632,
+   "code": 3164,
+   "photo": 731,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-french-lualatex",
+  "className": "acmart",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7615,
+   "glyphs": 7439,
+   "code": 3156,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-french-pdflatex",
+  "className": "acmart",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7123,
+   "glyphs": 7279,
+   "code": 3472,
+   "photo": 735,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-french-xelatex",
+  "className": "acmart",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7620,
+   "glyphs": 7442,
+   "code": 3164,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-german-lualatex",
+  "className": "acmart",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7615,
+   "glyphs": 7439,
+   "code": 3156,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-german-pdflatex",
+  "className": "acmart",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7123,
+   "glyphs": 7279,
+   "code": 3472,
+   "photo": 735,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-german-xelatex",
+  "className": "acmart",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7620,
+   "glyphs": 7442,
+   "code": 3164,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-hyperref-lualatex",
+  "className": "acmart",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7615,
+   "glyphs": 7439,
+   "code": 3156,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-hyperref-pdflatex",
+  "className": "acmart",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7123,
+   "glyphs": 7279,
+   "code": 3472,
+   "photo": 735,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-hyperref-xelatex",
+  "className": "acmart",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7620,
+   "glyphs": 7442,
+   "code": 3164,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-plain-lualatex",
+  "className": "acmart",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7615,
+   "glyphs": 7439,
+   "code": 3156,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-plain-pdflatex",
+  "className": "acmart",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7123,
+   "glyphs": 7279,
+   "code": 3472,
+   "photo": 735,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-plain-xelatex",
+  "className": "acmart",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7620,
+   "glyphs": 7442,
+   "code": 3164,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-spacing-lualatex",
+  "className": "acmart",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Class acmart Error: An attempt to redefine \\baselinestretch detected. Please do not do this for ACM submissions!."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-spacing-pdflatex",
+  "className": "acmart",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Class acmart Error: An attempt to redefine \\baselinestretch detected. Please do not do this for ACM submissions!."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-spacing-xelatex",
+  "className": "acmart",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Class acmart Error: An attempt to redefine \\baselinestretch detected. Please do not do this for ACM submissions!."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-spanish-lualatex",
+  "className": "acmart",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7615,
+   "glyphs": 7439,
+   "code": 3156,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-spanish-pdflatex",
+  "className": "acmart",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7123,
+   "glyphs": 7279,
+   "code": 3472,
+   "photo": 735,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-spanish-xelatex",
+  "className": "acmart",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7620,
+   "glyphs": 7442,
+   "code": 3164,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-subcaption-lualatex",
+  "className": "acmart",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7615,
+   "glyphs": 7439,
+   "code": 3156,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-subcaption-pdflatex",
+  "className": "acmart",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7123,
+   "glyphs": 7279,
+   "code": 3472,
+   "photo": 735,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "acmart-subcaption-xelatex",
+  "className": "acmart",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 7620,
+   "glyphs": 7442,
+   "code": 3164,
+   "photo": 691,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-external-lualatex",
+  "className": "article",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-external-pdflatex",
+  "className": "article",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-external-xelatex",
+  "className": "article",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 80,
+   "glyphs": 5326,
+   "code": 0,
+   "photo": 40,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-french-lualatex",
+  "className": "article",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-french-pdflatex",
+  "className": "article",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-french-xelatex",
+  "className": "article",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-german-lualatex",
+  "className": "article",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-german-pdflatex",
+  "className": "article",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-german-xelatex",
+  "className": "article",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-hyperref-lualatex",
+  "className": "article",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-hyperref-pdflatex",
+  "className": "article",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-hyperref-xelatex",
+  "className": "article",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-plain-lualatex",
+  "className": "article",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-plain-pdflatex",
+  "className": "article",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-plain-xelatex",
+  "className": "article",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-spacing-lualatex",
+  "className": "article",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-spacing-pdflatex",
+  "className": "article",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-spacing-xelatex",
+  "className": "article",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-spanish-lualatex",
+  "className": "article",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-spanish-pdflatex",
+  "className": "article",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-spanish-xelatex",
+  "className": "article",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-subcaption-lualatex",
+  "className": "article",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-subcaption-pdflatex",
+  "className": "article",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "article-subcaption-xelatex",
+  "className": "article",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-external-lualatex",
+  "className": "beamer",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-external-pdflatex",
+  "className": "beamer",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-external-xelatex",
+  "className": "beamer",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5907,
+   "glyphs": 6478,
+   "code": 863,
+   "photo": 436,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-french-lualatex",
+  "className": "beamer",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-french-pdflatex",
+  "className": "beamer",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-french-xelatex",
+  "className": "beamer",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5829,
+   "glyphs": 1152,
+   "code": 863,
+   "photo": 396,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-german-lualatex",
+  "className": "beamer",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-german-pdflatex",
+  "className": "beamer",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-german-xelatex",
+  "className": "beamer",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5829,
+   "glyphs": 1152,
+   "code": 863,
+   "photo": 396,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-hyperref-lualatex",
+  "className": "beamer",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-hyperref-pdflatex",
+  "className": "beamer",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-hyperref-xelatex",
+  "className": "beamer",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5829,
+   "glyphs": 1152,
+   "code": 863,
+   "photo": 396,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-plain-lualatex",
+  "className": "beamer",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-plain-pdflatex",
+  "className": "beamer",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-plain-xelatex",
+  "className": "beamer",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5829,
+   "glyphs": 1152,
+   "code": 863,
+   "photo": 396,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-spacing-lualatex",
+  "className": "beamer",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-spacing-pdflatex",
+  "className": "beamer",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-spacing-xelatex",
+  "className": "beamer",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5829,
+   "glyphs": 1152,
+   "code": 863,
+   "photo": 396,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-spanish-lualatex",
+  "className": "beamer",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-spanish-pdflatex",
+  "className": "beamer",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-spanish-xelatex",
+  "className": "beamer",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5829,
+   "glyphs": 1152,
+   "code": 863,
+   "photo": 396,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-subcaption-lualatex",
+  "className": "beamer",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6682,
+   "glyphs": 1147,
+   "code": 867,
+   "photo": 195,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-subcaption-pdflatex",
+  "className": "beamer",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 6829,
+   "glyphs": 1140,
+   "code": 868,
+   "photo": 163,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "beamer-subcaption-xelatex",
+  "className": "beamer",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 5829,
+   "glyphs": 1152,
+   "code": 863,
+   "photo": 396,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-external-lualatex",
+  "className": "elsarticle",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-external-pdflatex",
+  "className": "elsarticle",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-external-xelatex",
+  "className": "elsarticle",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 80,
+   "glyphs": 5326,
+   "code": 0,
+   "photo": 40,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-french-lualatex",
+  "className": "elsarticle",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-french-pdflatex",
+  "className": "elsarticle",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-french-xelatex",
+  "className": "elsarticle",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-german-lualatex",
+  "className": "elsarticle",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-german-pdflatex",
+  "className": "elsarticle",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-german-xelatex",
+  "className": "elsarticle",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-hyperref-lualatex",
+  "className": "elsarticle",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-hyperref-pdflatex",
+  "className": "elsarticle",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-hyperref-xelatex",
+  "className": "elsarticle",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-plain-lualatex",
+  "className": "elsarticle",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-plain-pdflatex",
+  "className": "elsarticle",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-plain-xelatex",
+  "className": "elsarticle",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-spacing-lualatex",
+  "className": "elsarticle",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-spacing-pdflatex",
+  "className": "elsarticle",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-spacing-xelatex",
+  "className": "elsarticle",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-spanish-lualatex",
+  "className": "elsarticle",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-spanish-pdflatex",
+  "className": "elsarticle",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-spanish-xelatex",
+  "className": "elsarticle",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-subcaption-lualatex",
+  "className": "elsarticle",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-subcaption-pdflatex",
+  "className": "elsarticle",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "elsarticle-subcaption-xelatex",
+  "className": "elsarticle",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-french-lualatex",
+  "className": "icml2027",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Undefined control sequence.",
+   "! Missing number, treated as zero.",
+   "! Illegal unit of measure (pt inserted)."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-french-pdflatex",
+  "className": "icml2027",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-french-xelatex",
+  "className": "icml2027",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-german-lualatex",
+  "className": "icml2027",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Undefined control sequence.",
+   "! Missing number, treated as zero.",
+   "! Illegal unit of measure (pt inserted)."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-german-pdflatex",
+  "className": "icml2027",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-german-xelatex",
+  "className": "icml2027",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-hyperref-lualatex",
+  "className": "icml2027",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Undefined control sequence.",
+   "! Missing number, treated as zero.",
+   "! Illegal unit of measure (pt inserted)."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-hyperref-pdflatex",
+  "className": "icml2027",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-hyperref-xelatex",
+  "className": "icml2027",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-plain-lualatex",
+  "className": "icml2027",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Undefined control sequence.",
+   "! Missing number, treated as zero.",
+   "! Illegal unit of measure (pt inserted)."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-plain-pdflatex",
+  "className": "icml2027",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-plain-xelatex",
+  "className": "icml2027",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-spacing-lualatex",
+  "className": "icml2027",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Undefined control sequence.",
+   "! Missing number, treated as zero.",
+   "! Illegal unit of measure (pt inserted)."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-spacing-pdflatex",
+  "className": "icml2027",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-spacing-xelatex",
+  "className": "icml2027",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-spanish-lualatex",
+  "className": "icml2027",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Undefined control sequence.",
+   "! Missing number, treated as zero.",
+   "! Illegal unit of measure (pt inserted).",
+   "! Argument of \\language@active@arg~ has an extra }.",
+   "! Paragraph ended before \\language@active@arg~ was complete."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-spanish-pdflatex",
+  "className": "icml2027",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Argument of \\language@active@arg~ has an extra }.",
+   "! Paragraph ended before \\language@active@arg~ was complete."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-spanish-xelatex",
+  "className": "icml2027",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Argument of \\language@active@arg~ has an extra }.",
+   "! Paragraph ended before \\language@active@arg~ was complete."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-subcaption-lualatex",
+  "className": "icml2027",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "not applicable",
+  "complaints": [
+   "! Undefined control sequence.",
+   "! Missing number, treated as zero.",
+   "! Illegal unit of measure (pt inserted)."
+  ]
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-subcaption-pdflatex",
+  "className": "icml2027",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "icml2027-subcaption-xelatex",
+  "className": "icml2027",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-external-lualatex",
+  "className": "IEEEtran",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-external-pdflatex",
+  "className": "IEEEtran",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-external-xelatex",
+  "className": "IEEEtran",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 80,
+   "glyphs": 5326,
+   "code": 0,
+   "photo": 40,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-french-lualatex",
+  "className": "IEEEtran",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-french-pdflatex",
+  "className": "IEEEtran",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-french-xelatex",
+  "className": "IEEEtran",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-german-lualatex",
+  "className": "IEEEtran",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-german-pdflatex",
+  "className": "IEEEtran",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-german-xelatex",
+  "className": "IEEEtran",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-hyperref-lualatex",
+  "className": "IEEEtran",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-hyperref-pdflatex",
+  "className": "IEEEtran",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-hyperref-xelatex",
+  "className": "IEEEtran",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-plain-lualatex",
+  "className": "IEEEtran",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-plain-pdflatex",
+  "className": "IEEEtran",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-plain-xelatex",
+  "className": "IEEEtran",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-spacing-lualatex",
+  "className": "IEEEtran",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-spacing-pdflatex",
+  "className": "IEEEtran",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-spacing-xelatex",
+  "className": "IEEEtran",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-spanish-lualatex",
+  "className": "IEEEtran",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-spanish-pdflatex",
+  "className": "IEEEtran",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-spanish-xelatex",
+  "className": "IEEEtran",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-subcaption-lualatex",
+  "className": "IEEEtran",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-subcaption-pdflatex",
+  "className": "IEEEtran",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "IEEEtran-subcaption-xelatex",
+  "className": "IEEEtran",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-external-lualatex",
+  "className": "llncs",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-external-pdflatex",
+  "className": "llncs",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-external-xelatex",
+  "className": "llncs",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 80,
+   "glyphs": 6221,
+   "code": 1075,
+   "photo": 40,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "wide",
+   "glyphs",
+   "code",
+   "photo"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-french-lualatex",
+  "className": "llncs",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-french-pdflatex",
+  "className": "llncs",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-french-xelatex",
+  "className": "llncs",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-german-lualatex",
+  "className": "llncs",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-german-pdflatex",
+  "className": "llncs",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-german-xelatex",
+  "className": "llncs",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-hyperref-lualatex",
+  "className": "llncs",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-hyperref-pdflatex",
+  "className": "llncs",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-hyperref-xelatex",
+  "className": "llncs",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-plain-lualatex",
+  "className": "llncs",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-plain-pdflatex",
+  "className": "llncs",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-plain-xelatex",
+  "className": "llncs",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-spacing-lualatex",
+  "className": "llncs",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-spacing-pdflatex",
+  "className": "llncs",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-spacing-xelatex",
+  "className": "llncs",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-spanish-lualatex",
+  "className": "llncs",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-spanish-pdflatex",
+  "className": "llncs",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-spanish-xelatex",
+  "className": "llncs",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-subcaption-lualatex",
+  "className": "llncs",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-subcaption-pdflatex",
+  "className": "llncs",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "llncs-subcaption-xelatex",
+  "className": "llncs",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-external-lualatex",
+  "className": "memoir",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-external-pdflatex",
+  "className": "memoir",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-external-xelatex",
+  "className": "memoir",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 80,
+   "glyphs": 5326,
+   "code": 0,
+   "photo": 40,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-french-lualatex",
+  "className": "memoir",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-french-pdflatex",
+  "className": "memoir",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-french-xelatex",
+  "className": "memoir",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-german-lualatex",
+  "className": "memoir",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-german-pdflatex",
+  "className": "memoir",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-german-xelatex",
+  "className": "memoir",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-hyperref-lualatex",
+  "className": "memoir",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-hyperref-pdflatex",
+  "className": "memoir",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-hyperref-xelatex",
+  "className": "memoir",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-plain-lualatex",
+  "className": "memoir",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-plain-pdflatex",
+  "className": "memoir",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-plain-xelatex",
+  "className": "memoir",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-spacing-lualatex",
+  "className": "memoir",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-spacing-pdflatex",
+  "className": "memoir",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-spacing-xelatex",
+  "className": "memoir",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-spanish-lualatex",
+  "className": "memoir",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-spanish-pdflatex",
+  "className": "memoir",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-spanish-xelatex",
+  "className": "memoir",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 88,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-subcaption-lualatex",
+  "className": "memoir",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-subcaption-pdflatex",
+  "className": "memoir",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "memoir-subcaption-xelatex",
+  "className": "memoir",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-french-lualatex",
+  "className": "neurips_2026",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-french-pdflatex",
+  "className": "neurips_2026",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-french-xelatex",
+  "className": "neurips_2026",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-german-lualatex",
+  "className": "neurips_2026",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-german-pdflatex",
+  "className": "neurips_2026",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-german-xelatex",
+  "className": "neurips_2026",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-hyperref-lualatex",
+  "className": "neurips_2026",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-hyperref-pdflatex",
+  "className": "neurips_2026",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-hyperref-xelatex",
+  "className": "neurips_2026",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-plain-lualatex",
+  "className": "neurips_2026",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-plain-pdflatex",
+  "className": "neurips_2026",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-plain-xelatex",
+  "className": "neurips_2026",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-spacing-lualatex",
+  "className": "neurips_2026",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-spacing-pdflatex",
+  "className": "neurips_2026",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-spacing-xelatex",
+  "className": "neurips_2026",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-spanish-lualatex",
+  "className": "neurips_2026",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-spanish-pdflatex",
+  "className": "neurips_2026",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-spanish-xelatex",
+  "className": "neurips_2026",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-subcaption-lualatex",
+  "className": "neurips_2026",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-subcaption-pdflatex",
+  "className": "neurips_2026",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "neurips_2026-subcaption-xelatex",
+  "className": "neurips_2026",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-external-lualatex",
+  "className": "revtex4-2",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-external-pdflatex",
+  "className": "revtex4-2",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-external-xelatex",
+  "className": "revtex4-2",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 80,
+   "glyphs": 5326,
+   "code": 0,
+   "photo": 40,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-french-lualatex",
+  "className": "revtex4-2",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-french-pdflatex",
+  "className": "revtex4-2",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-french-xelatex",
+  "className": "revtex4-2",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-german-lualatex",
+  "className": "revtex4-2",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-german-pdflatex",
+  "className": "revtex4-2",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-german-xelatex",
+  "className": "revtex4-2",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-hyperref-lualatex",
+  "className": "revtex4-2",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-hyperref-pdflatex",
+  "className": "revtex4-2",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-hyperref-xelatex",
+  "className": "revtex4-2",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-plain-lualatex",
+  "className": "revtex4-2",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-plain-pdflatex",
+  "className": "revtex4-2",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-plain-xelatex",
+  "className": "revtex4-2",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-spacing-lualatex",
+  "className": "revtex4-2",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-spacing-pdflatex",
+  "className": "revtex4-2",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-spacing-xelatex",
+  "className": "revtex4-2",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-spanish-lualatex",
+  "className": "revtex4-2",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-spanish-pdflatex",
+  "className": "revtex4-2",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-spanish-xelatex",
+  "className": "revtex4-2",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-subcaption-lualatex",
+  "className": "revtex4-2",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-subcaption-pdflatex",
+  "className": "revtex4-2",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "revtex4-2-subcaption-xelatex",
+  "className": "revtex4-2",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 38,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-external-lualatex",
+  "className": "scrartcl",
+  "situation": "external",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-external-pdflatex",
+  "className": "scrartcl",
+  "situation": "external",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-external-xelatex",
+  "className": "scrartcl",
+  "situation": "external",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 80,
+   "glyphs": 5326,
+   "code": 0,
+   "photo": 40,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-french-lualatex",
+  "className": "scrartcl",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-french-pdflatex",
+  "className": "scrartcl",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-french-xelatex",
+  "className": "scrartcl",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-german-lualatex",
+  "className": "scrartcl",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-german-pdflatex",
+  "className": "scrartcl",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-german-xelatex",
+  "className": "scrartcl",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-hyperref-lualatex",
+  "className": "scrartcl",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-hyperref-pdflatex",
+  "className": "scrartcl",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-hyperref-xelatex",
+  "className": "scrartcl",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-plain-lualatex",
+  "className": "scrartcl",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-plain-pdflatex",
+  "className": "scrartcl",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-plain-xelatex",
+  "className": "scrartcl",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-spacing-lualatex",
+  "className": "scrartcl",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-spacing-pdflatex",
+  "className": "scrartcl",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-spacing-xelatex",
+  "className": "scrartcl",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-spanish-lualatex",
+  "className": "scrartcl",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-spanish-pdflatex",
+  "className": "scrartcl",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-spanish-xelatex",
+  "className": "scrartcl",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-subcaption-lualatex",
+  "className": "scrartcl",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-subcaption-pdflatex",
+  "className": "scrartcl",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "scrartcl-subcaption-xelatex",
+  "className": "scrartcl",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 43,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 0,
+   "code": 0,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": false,
+  "followsPaper": [],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-french-lualatex",
+  "className": "svjour3",
+  "situation": "french",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-french-pdflatex",
+  "className": "svjour3",
+  "situation": "french",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-french-xelatex",
+  "className": "svjour3",
+  "situation": "french",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-german-lualatex",
+  "className": "svjour3",
+  "situation": "german",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-german-pdflatex",
+  "className": "svjour3",
+  "situation": "german",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-german-xelatex",
+  "className": "svjour3",
+  "situation": "german",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-hyperref-lualatex",
+  "className": "svjour3",
+  "situation": "hyperref",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-hyperref-pdflatex",
+  "className": "svjour3",
+  "situation": "hyperref",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-hyperref-xelatex",
+  "className": "svjour3",
+  "situation": "hyperref",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-plain-lualatex",
+  "className": "svjour3",
+  "situation": "plain",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-plain-pdflatex",
+  "className": "svjour3",
+  "situation": "plain",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-plain-xelatex",
+  "className": "svjour3",
+  "situation": "plain",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-spacing-lualatex",
+  "className": "svjour3",
+  "situation": "spacing",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-spacing-pdflatex",
+  "className": "svjour3",
+  "situation": "spacing",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-spacing-xelatex",
+  "className": "svjour3",
+  "situation": "spacing",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-spanish-lualatex",
+  "className": "svjour3",
+  "situation": "spanish",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-spanish-pdflatex",
+  "className": "svjour3",
+  "situation": "spanish",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-spanish-xelatex",
+  "className": "svjour3",
+  "situation": "spanish",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-subcaption-lualatex",
+  "className": "svjour3",
+  "situation": "subcaption",
+  "engine": "lualatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1079,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-subcaption-pdflatex",
+  "className": "svjour3",
+  "situation": "subcaption",
+  "engine": "pdflatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1065,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ },
+ {
+  "version": "6e6db20db42418ad64205e815a887d270e112d36143bf92383910617a3534ffd",
+  "id": "svjour3-subcaption-xelatex",
+  "className": "svjour3",
+  "situation": "subcaption",
+  "engine": "xelatex",
+  "status": "passed",
+  "complaints": [],
+  "textPixels": 0,
+  "figures": {
+   "narrow": 0,
+   "wide": 0,
+   "glyphs": 895,
+   "code": 1075,
+   "photo": 0,
+   "symbols": 0
+  },
+  "ownMath": true,
+  "followsPaper": [
+   "glyphs",
+   "code"
+  ],
+  "tooWideInPaperFonts": 0
+ }
+]
